@@ -18,6 +18,7 @@ export default defineConfig({
         noclip: 'noclip.html',
         bannerfall: 'bannerfall.html',
         deadweight: 'deadweight.html',
+        reclamation: 'reclamation.html',
       },
       output: {
         manualChunks(id) {
